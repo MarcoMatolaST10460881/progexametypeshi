@@ -1,0 +1,6 @@
+Movie ticket report
+*****************************************
+Movie name: Napoleon
+Movie Ticket orice: 100
+Number of ticket: 3
+Total ticket price: R342.0

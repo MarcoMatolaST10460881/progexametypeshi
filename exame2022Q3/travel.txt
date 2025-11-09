@@ -1,0 +1,6 @@
+TRAVEL LOG
+********************************************
+Destination 1: Port Elizabeth
+Destination 2: Durban
+Travel By: Train
+********************************************
